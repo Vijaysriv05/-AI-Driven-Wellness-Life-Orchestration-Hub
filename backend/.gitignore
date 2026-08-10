@@ -35,3 +35,10 @@ out/
 
 ### VS Code ###
 .vscode/
+
+### Maven & Target ###
+target/
+*.log
+backend_log.txt
+output.txt
+
